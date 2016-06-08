@@ -15,6 +15,7 @@
 * **resultText**  
 成功の場合は"OK"が返ります。エラーの場合はエラーを示す言語キーワードが返ります。
 
+
 # deleteImage
 画像の削除用コマンド
 
@@ -29,13 +30,6 @@
 といった実施結果のメッセージが。
 失敗時はエラーメッセージが格納されます。
 
-# getImageList
-
-## 入力
-なし。
-
-## 出力
-（執筆中）
 
 # getImageTagsAndImageList
 
@@ -43,7 +37,19 @@
 なし。
 
 ## 出力
-（執筆中）
+* **imageList**  
+画像のURLの配列。
+
+* **imageDir**  
+画像が保存されているディレクトリのパス。
+
+* **tagInfos**  
+以下の情報を持つハッシュの配列
+ * **tags**  
+ タグ文字列。複数個のタグを持つ場合はスペースで区切りこのデータ１つにまとめます。
+ * **password**  
+ 画像に付与するパスワード文字列。なしの場合は空文字。
+
 
 # changeImageTags
 画像のタグ情報の更新
@@ -60,25 +66,4 @@
 ## 出力
 なし。
 
-# uploadImageUrl
-
-## 入力
-* **imageUrl**: `imageUrl`
-* **tagInfo**: `tagInfo`
-
-## 出力
-（執筆中）
-
-```actionscript
-getUrlRequestForSendCommandData(params:Object):URLRequest {
-
-var request:URLRequest = new URLRequest();
-request.url = Config.getInstance().getDodontoFServerCgiUrl();
-request.method = URLRequestMethod.POST;
-
-request.contentType = "application/x-msgpack";
-request.data = Utils.getMessagePack(params);
-
-return request;
-```
 
