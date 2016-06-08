@@ -56,4 +56,4 @@
 * **isFirstChatRefresh**  
 初回のチャット送信時に true で送付される情報。
 * **lastUpdateTimes**  
-更新時刻情報。入力の lastUpdateTimes と遂になる情報が格納されています。次回のrefresh実行時にはこの値を入力として渡す形で処理します。  
+更新時刻情報。入力の lastUpdateTimes と遂になる情報が格納されています。次回のrefresh実行時にはこの値を入力として渡す形で処理します。

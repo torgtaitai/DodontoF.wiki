@@ -57,7 +57,7 @@
 リソースの削除。
 
 ## 入力
-* **resourceId**: `resourceId`
+* **resourceId**  
 リソース管理ID。
 
 ## 出力
