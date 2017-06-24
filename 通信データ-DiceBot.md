@@ -17,7 +17,11 @@
 
 # getBotTableInfos
 「どどんとふ」に追加されているダイスボット表の一覧を取得するコマンド  
+
 ダイスボットに組み込まれている表とは異なり、extratables ディレクトリ配下に生成される情報のみを扱います。
+
+各部屋において追加されているダイスボット表のファイル名は imageUploadSpace/room_N/diceBotTable_*.txt です。
+
 ## 入力
 なし。
 
